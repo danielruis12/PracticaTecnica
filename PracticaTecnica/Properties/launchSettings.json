@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PracticaTecnica": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\druizs\\Downloads\\archivo_prueba.txt\""
+    }
+  }
+}
